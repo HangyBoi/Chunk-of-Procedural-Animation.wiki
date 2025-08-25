@@ -23,13 +23,15 @@ This research provided a high-level overview of the core mathematical principles
 
 To ground the theory, I successfully completed the official Unity Learn project: **"Prototyping a Procedural Animated Boss."** This tutorial was instrumental in understanding the practical workflow.
 
-*[OPTIONAL: Insert a screenshot of the completed Unity Learn tutorial scene, showing the two-legged creature.]*
+![boss_SHOWCASE](https://github.com/user-attachments/assets/d66c4aed-8d45-4434-8d79-8bedfa191590)
 
 **Key Concepts Learned & Applied:**
 *   **Unity Animation Rigging Package:** Became proficient in setting up the basic `Rig Builder` and `Rig` components required for any procedural animation.
 *   **Damped Transform Constraint:** Implemented this constraint to create smooth, reactive follow-motion, a key component for secondary animation (e.g., tails, accessories).
 *   **Two Bone IK Constraint:** Set up and configured IK for a two-legged creature, learning how to define the root, mid, and tip bones for the solver.
 *   **C# Control with `IKFootSolver`:** Analyzed and understood the custom C# script that drives the IK logic, including how it uses raycasting to detect ground and position IK targets. This was the most critical takeaway for the subsequent project phases.
+
+![2walker_SHOWCASE](https://github.com/user-attachments/assets/8e3b8b72-9a09-47bb-ba81-c984faeefafe)
 
 ### 3. Industry & Tooling Research
 
