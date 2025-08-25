@@ -1,36 +1,42 @@
-# Procedural Animation with Inverse Kinematics in Unity
+# Procedural Animation & Inverse Kinematics in Unity
 
-Welcome to the portfolio documentation for my procedural animation project. This project was a deep dive into the principles of real-time, code-driven animation, developed for my Personal Portfolio 4 at Creative Media and Game Technology. The goal was to research and implement dynamic, environment-aware walking systems for multi-legged creatures in Unity.
+**Author:** Nichita Cebotari
 
----
+**Project Duration:** [Start Date] - [End Date]
 
-## Final Showcase: The Procedural Spider
-
-This video demonstrates the final result of the system implemented for Learning Outcome 2: a high-performance, 8-legged creature that dynamically adapts to complex terrain.
-
-[Embed Your Best 30-60 Second Spider Showcase Video/GIF Here]
+**Core Technologies:** Unity, C#, Unity Animation Rigging Package
 
 ---
 
-### Project Goals
+## Project Overview
 
-This project was broken down into two main practical learning outcomes:
-1.  **LO2: The Spider:** Engineer a robust, multi-legged procedural walker from the ground up, focusing on realistic gait, stability, and performance.
-2.  **LO3: The Gecko:** Build upon the foundational knowledge by implementing a more complex creature with advanced body-to-terrain adaptation and solving critical spatial transformation bugs.
+This portfolio showcases the research and implementation of procedural animation systems using Inverse Kinematics (IK) in Unity. The project progresses from a foundational theoretical study of IK principles to the practical development of two distinct creatures: a simple, ground-adaptive spider and a more complex, dynamically-behaving quadruped. The primary goal was to create believable, real-time motion that adapts to the environment without relying on pre-made animations.
 
-### Key Systems Developed
+## Final Demonstrations
 
-*   **Decoupled Input & Movement Architecture:** A stable and scalable system where player input is separated from the animation controller.
-*   **Realistic Tripod Gait:** Coordinated leg movement for maximum stability and a believable scuttling motion.
-*   **Dynamic Body-to-Terrain Adaptation:** Real-time adjustment of the creature's body height and tilt to conform perfectly to any slope.
-*   **Momentum & Body Lean:** Secondary motion systems that give the creature a sense of weight and physical presence.
-*   **Performance Optimization:** Staggered raycasting to distribute the performance cost of ground detection over multiple frames.
+### Advanced Creature: Dynamic Locomotion & Targeting
+
+This creature demonstrates the culmination of the project's learning outcomes. It features a fully procedural walk cycle, dynamic body orientation to uneven terrain, and independent head/gaze tracking.
+
+*[INSERT YOUR BEST GIF OR VIDEO HERE: The advanced animal walking over bumps and looking at a target.]*
+
+### Simple Spider: Ground Adaptation
+
+This initial prototype demonstrates the core IK principles, with each leg using raycasting to find its footing on varied surfaces.
+
+*[INSERT GIF OR VIDEO HERE: The spider walking over a bumpy surface or up a small set of stairs.]*
 
 ---
 
-### Project Pages (Table of Contents)
+## Project Breakdown & Learning Outcomes
 
-*   [[Technical Deep Dive: The Procedural Spider (LO2)]]
-*   [[Technical Deep Dive: The Procedural Gecko (LO3)]]
-*   [[Code Showcase]]
-*   [[Personal Reflection & Learning Outcomes]]
+This project was structured around three core learning outcomes, each documented on a separate page:
+
+*   ### [[1. Research and Theory into IK | LO1-Research]]
+    *A deep dive into the mathematical and theoretical foundations of Inverse Kinematics.*
+
+*   ### [[2. Simple IK-Spider Implementation | LO2-IK-Spider]]
+    *The first practical application, focusing on ground detection and a basic procedural gait for a multi-legged creature.*
+
+*   ### [[3. Advanced Bone-Based Animal | LO3-Advanced-Animal]]
+    *Building upon the initial prototype to create a more complex creature with advanced behaviors like target following and dynamic body/head orientation.*
