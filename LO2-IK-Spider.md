@@ -80,3 +80,93 @@ if (activeGroupNeedsToStep)
     // It's now the other group's turn to be active
     useGroupA = !useGroupA;
 }
+```
+
+**Code Snippet: Dynamic Body Adjustment (`AdjustBodyTransform` Coroutine)**
+This function runs continuously to update the body's position and rotation. It averages the foot positions and ground normals, then smoothly interpolates the body's transform to match, creating a fluid, terrain-adaptive effect.
+
+```csharp
+// From the AdjustBodyTransform() Coroutine in LegController.cs
+
+// Collect leg information to calculate body transform
+foreach (Leg leg in legs)
+{
+    tipCenter += leg.TipPos;
+    bodyUp += leg.TipUpDir + leg.RaycastTipNormal;
+}
+//...
+tipCenter /= legs.Length;
+bodyUp.Normalize();
+
+// Interpolate position from old to new
+bodyPos = tipCenter + bodyUp * bodyHeight;
+bodyTransform.position = Vector3.Lerp(bodyTransform.position, bodyPos, bodyPositionSmoothTime);
+
+// Calculate the base rotation to align with the ground
+bodyRight = Vector3.Cross(bodyUp, bodyTransform.forward);
+bodyForward = Vector3.Cross(bodyRight, bodyUp);
+Quaternion groundAlignmentRotation = Quaternion.LookRotation(bodyForward, bodyUp);
+
+// ... (Lean logic removed for brevity) ...
+
+// Interpolate rotation from old to new
+bodyTransform.rotation = Quaternion.Slerp(bodyTransform.rotation, bodyRotation, bodyRotationSmoothTime);
+```
+
+#### 3. The Individual Leg (`Leg.cs`)
+
+This script lives on each leg. Its sole responsibilities are:
+*   Raycasting downwards to find the ground.
+*   Checking if it has been stretched too far from its ideal position.
+*   Executing the step animation when told to by the `LegController`.
+
+**Code Snippet: Step Trigger Logic (`Update` method)**
+This simple check in the `Update` loop is the heart of the system. It initiates a step only when the leg is allowed to move (`Movable`) and its foot is too far from the desired ground position.
+
+```csharp
+// In Leg.cs
+private void Update()
+{
+    TipDistance = (RaycastTipPos - TipPos).magnitude;
+
+    // If the distance gets too far, and we are allowed to move, start the step.
+    if (!Animating && (TipDistance > stepDistance && Movable))
+    {
+        StartCoroutine(AnimateLeg());
+    }
+}
+```
+
+**Code Snippet: Procedural Step Animation (`AnimateLeg` Coroutine)**
+This coroutine procedurally generates the foot's motion. It moves the `TipPos` (which the IK target follows) from its starting point to its destination over a set `stepDuration`. It uses `AnimationCurve`s to create a smooth step motion and a realistic arc.
+
+```csharp
+// In Leg.cs
+private IEnumerator AnimateLeg()
+{
+    Animating = true;
+    float timer = 0.0f;
+    Vector3 startingTipPos = TipPos;
+    // Calculate the direction and add a slight overshoot for a more natural feel
+    Vector3 tipDirVec = RaycastTipPos - TipPos;
+    tipDirVec += tipDirVec.normalized * stepOvershoot;
+    
+    // ... (Vector math to calculate the 'up' direction for the arc) ...
+
+    while (timer < stepDuration + STEP_DURATION_FRAME_TIME)
+    {
+        float animTime = speedCurve.Evaluate(timer / stepDuration);
+
+        // Move the foot along the step direction
+        TipPos = startingTipPos + tipDirVec * animTime; 
+        // Add height to the foot's movement based on the height curve
+        TipPos += TipUpDir * heightCurve.Evaluate(animTime) * stepHeight;
+
+        UpdateIKTargetTransform();
+        timer += STEP_DURATION_FRAME_TIME;
+        yield return new WaitForSeconds(STEP_DURATION_FRAME_TIME);
+    }
+
+    Animating = false;
+}
+```
