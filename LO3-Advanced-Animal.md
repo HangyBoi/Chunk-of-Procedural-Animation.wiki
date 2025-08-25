@@ -1,6 +1,3 @@
-### Template 4: Learning Outcome 3 Page (`LO3-Advanced-Animal.md`)
-
-```markdown
 # Learning Outcome 3: More Advanced Bone-Based Animal
 
 **Objective:** To implement a more complex character controller, building upon the skills from LO2 to include features like dynamic body orientation and target-following.
