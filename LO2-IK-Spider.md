@@ -8,7 +8,7 @@
 
 This prototype features an 8-legged creature built from simple primitives. It uses a tripod gait algorithm to walk, dynamically adjusting its body height and orientation while each leg individually finds its footing using raycasting.
 
-![spider_UPSIDE](https://github.com/user-attachments/assets/84c682e7-7a43-41cd-b40f-803c031309f2)
+![8Spider_SHOWCASE](https://github.com/user-attachments/assets/27083d93-f2d8-4d0a-a7d0-26d3e30211a0)
 
 ---
 
