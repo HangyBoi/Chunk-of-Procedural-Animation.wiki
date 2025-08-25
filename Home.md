@@ -2,8 +2,6 @@
 
 **Author:** Nichita Cebotari
 
-**Project Duration:** [Start Date] - [End Date]
-
 **Core Technologies:** Unity, C#, Unity Animation Rigging Package
 
 ---
