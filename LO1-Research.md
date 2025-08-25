@@ -13,9 +13,9 @@ My approach combined initial theoretical research with a focused, hands-on imple
 Initial research involved studying foundational articles on the mathematics and logic behind Inverse Kinematics.
 
 *   **Key Articles:**
-    *   *Inverse Kinematics in 2D: The Mathematics* (Alan Zucconi)
-    *   *Inverse Kinematics in 2D: The Code* (Alan Zucconi)
-    *   *Inverse Kinematics in 3D* (Alan Zucconi)
+    *   [*Inverse Kinematics in 2D: The Mathematics* (Alan Zucconi)](https://www.alanzucconi.com/2018/05/02/ik-2d-1/)
+    *   [*Inverse Kinematics in 2D: The Code* (Alan Zucconi)](https://www.alanzucconi.com/2018/05/02/ik-2d-2/)
+    *   [*Inverse Kinematics in 3D* (Alan Zucconi)](https://www.alanzucconi.com/2020/09/14/inverse-kinematics-in-3d/)
 
 This research provided a high-level overview of the core mathematical principles, but a hands-on approach proved more effective for grasping the practical application within the Unity engine.
 
