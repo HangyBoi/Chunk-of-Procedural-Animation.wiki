@@ -3,6 +3,7 @@
 **Author:** Nichita Cebotari
 
 **Core Technologies:** Unity, C#, Unity Animation Rigging Package
+<img width="1608" height="822" alt="image" src="https://github.com/user-attachments/assets/ecdc3d60-4b46-4ad0-a461-2c3b37dcca4e" />
 
 ---
 
