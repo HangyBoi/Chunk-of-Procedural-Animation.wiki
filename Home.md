@@ -16,13 +16,13 @@ This portfolio showcases the research and implementation of procedural animation
 
 This creature demonstrates the culmination of the project's learning outcomes. It features a fully procedural walk cycle, dynamic body orientation to uneven terrain, and independent head/gaze tracking.
 
-![BoneheadGecko_SHOWCASE_compr](https://github.com/user-attachments/assets/6fa9c9c8-ff6d-47a4-8937-ac785fd8f1a2)
+![gecko_FOLLOW-ezgif com-optimize](https://github.com/user-attachments/assets/998026d3-9d4d-43d5-a7ab-e50aaed2c864)
 
 ### Simple Spider: Ground Adaptation
 
 This initial prototype demonstrates the core IK principles, with each leg using raycasting to find its footing on varied surfaces.
 
-![8Spider_SHOWCASE](https://github.com/user-attachments/assets/6e0ac8e7-b8c5-433b-bb25-de84e7979116)
+![spider_UPSIDE](https://github.com/user-attachments/assets/87b3f6dc-7024-40f5-86a4-7ee262c589a5)
 
 ---
 
