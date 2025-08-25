@@ -2,7 +2,7 @@
 
 **Author:** Nichita Cebotari
 
-**Project Duration:** August 1st, 2025 - August 20th, 2025 (Total Hours: 80+)
+**Project Duration:** August 1st, 2025 - August 25th, 2025 (Total Hours: 80+)
 
 **Core Technologies:** Unity, C#, Unity Animation Rigging Package, Custom IK Solvers
 
