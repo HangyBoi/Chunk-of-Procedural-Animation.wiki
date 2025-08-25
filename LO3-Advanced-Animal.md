@@ -16,7 +16,7 @@ A key learning from this project was moving beyond Unity's built-in Animation Ri
 
 The final result is a fully procedural creature capable of dynamic and adaptive behavior. All systems can be toggled and tweaked in real-time via the inspector, demonstrating a modular and highly controllable architecture.
 
-![gecko_FOLLOW-ezgif com-optimize](https://github.com/user-attachments/assets/3fda43a8-30cf-4f5e-af1a-cd6e0f3444e0)
+![BoneheadGecko_SHOWCASE_compr](https://github.com/user-attachments/assets/e6d90cdd-e83c-43dd-9382-c0adde6726e8)
 
 #### System Control Panel
 The `GeckoController` provides a centralized inspector for managing every procedural layer, from root motion to fine-grained eye tracking.
