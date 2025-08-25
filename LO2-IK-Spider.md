@@ -42,3 +42,17 @@ void Update()
         ikTarget.position = hit.point;
     }
 }
+
+4. Procedural Gait Logic
+A simple "step" algorithm was implemented. Each leg checks its distance from its IK target. If the distance exceeds a certain stepThreshold, the leg is instructed to move its target to a new, desired position over a short duration. The legs move in an alternating sequence to maintain stability.
+Code Snippet: Step Trigger Logic
+code
+C#
+// Simplified logic for deciding when to step
+float distanceToTarget = Vector3.Distance(footTransform.position, ikTarget.position);
+
+if (distanceToTarget > stepThreshold)
+{
+    // Start the coroutine to move the IK target to a new forward position
+    StartCoroutine(MoveLegToTarget());
+}
