@@ -1,6 +1,3 @@
-
----
-
 ### Template 4: Learning Outcome 3 Page (`LO3-Advanced-Animal.md`)
 
 ```markdown
