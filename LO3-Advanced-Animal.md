@@ -168,7 +168,7 @@ public void TryMove()
 }
 ```
 
-https://github.com/user-attachments/assets/e33c1a22-d363-48fc-96a8-35f27b4b87bd
+![gecko_Control_optimized](https://github.com/user-attachments/assets/5d851f04-31f0-47bd-9545-3c7fd1bfa8c6)
 
 ### Personal Contributions & Refinements
 
