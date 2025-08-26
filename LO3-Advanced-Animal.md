@@ -28,8 +28,7 @@ The `GeckoController` provides a centralized inspector for managing every proced
 #### Creature Rig
 The system is applied to a pre-rigged gecko model, with procedural controls layered on top of the skeletal hierarchy.
 
-<img width="1240" height="750" alt="gecko_skeleton_simple" src="https://github.com/user-attachments/assets/fcd8be29-a4e2-4abe-8a48-70f0ebd80bed" />
-
+<img width="962" height="570" alt="gecko_skeleton_simple" src="https://github.com/user-attachments/assets/b62d0cb1-af25-46f6-96d8-073149a2a2b5" />
 
 ---
 
