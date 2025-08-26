@@ -113,6 +113,8 @@ Quaternion groundAlignmentRotation = Quaternion.LookRotation(bodyForward, bodyUp
 bodyTransform.rotation = Quaternion.Slerp(bodyTransform.rotation, bodyRotation, bodyRotationSmoothTime);
 ```
 
+![spider_legController_optimized](https://github.com/user-attachments/assets/a000c2fa-482b-47ed-84a5-7394e73f2d15)
+
 #### 3. The Individual Leg (`Leg.cs`)
 
 This script lives on each leg. Its sole responsibilities are:
