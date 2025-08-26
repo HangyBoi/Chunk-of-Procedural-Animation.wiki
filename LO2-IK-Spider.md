@@ -27,6 +27,8 @@ The system was developed following a logical, step-by-step process, inspired by 
 9.  **Dynamic Body Position:** The spider's body height is not fixed. It's calculated as the average position of all feet, plus a vertical offset. This makes the spider's body move up and down with the terrain.
 10. **Dynamic Body Rotation:** The body's rotation is also calculated dynamically, averaging the ground normals beneath each foot to allow it to tilt and align with slopes.
 
+![spider_Constraint_optimized](https://github.com/user-attachments/assets/6d0ae777-c52c-46ae-b911-3de60ce893e1)
+
 ---
 
 ### Core Components & Code Highlights
@@ -35,7 +37,7 @@ The system was developed following a logical, step-by-step process, inspired by 
 
 The spider was built for simplicity to focus on the code. The hierarchy consists of a central `Body` object, `RaycastOrigins` for each leg, and the leg chains themselves. Each leg has a `Two Bone IK Constraint` targeting a movable `IK_Target` object.
 
-<img width="762" height="376" alt="spider_Hierarchy_text" src="https://github.com/user-attachments/assets/e94f1c0b-183a-4192-a05f-d0acdf381501" />
+<img width="1200" height="621" alt="spider_Hierarchy_text" src="https://github.com/user-attachments/assets/e94f1c0b-183a-4192-a05f-d0acdf381501" />
 
 #### 2. The Gait Controller (`LegController.cs`)
 
@@ -172,3 +174,5 @@ private IEnumerator AnimateLeg()
     Animating = false;
 }
 ```
+
+![spider_Leg_Optimized](https://github.com/user-attachments/assets/7710fae0-7496-48bf-b786-39e5f6a322e9)
