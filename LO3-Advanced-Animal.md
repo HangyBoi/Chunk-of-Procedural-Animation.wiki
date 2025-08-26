@@ -10,6 +10,8 @@
 
 A key learning from this project was moving beyond Unity's built-in Animation Rigging package. This creature uses a custom, lightweight IK solver (provided via the tutorial) for its leg animations. This approach proved more direct and less restrictive than Unity's component-heavy system, offering a valuable insight into why many professional projects opt for custom or third-party IK solutions like Final IK.
 
+![gecko_constraints-optimized](https://github.com/user-attachments/assets/f98ddc95-18b0-4b72-a392-d31fdb4fb6e0)
+
 ---
 
 ### Final Showcase & System Overview
@@ -26,7 +28,7 @@ The `GeckoController` provides a centralized inspector for managing every proced
 #### Creature Rig
 The system is applied to a pre-rigged gecko model, with procedural controls layered on top of the skeletal hierarchy.
 
-<img width="720" height="425" alt="gecko_skeleton_simple" src="https://github.com/user-attachments/assets/fcd8be29-a4e2-4abe-8a48-70f0ebd80bed" />
+<img width="1240" height="750" alt="gecko_skeleton_simple" src="https://github.com/user-attachments/assets/fcd8be29-a4e2-4abe-8a48-70f0ebd80bed" />
 
 
 ---
