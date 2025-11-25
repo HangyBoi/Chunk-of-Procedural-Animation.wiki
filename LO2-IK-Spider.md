@@ -37,7 +37,7 @@ The system was developed following a logical, step-by-step process, inspired by 
 
 The spider was built for simplicity to focus on the code. The hierarchy consists of a central `Body` object, `RaycastOrigins` for each leg, and the leg chains themselves. Each leg has a `Two Bone IK Constraint` targeting a movable `IK_Target` object.
 
-<img width="1200" height="621" alt="spider_Hierarchy_text" src="https://github.com/user-attachments/assets/e94f1c0b-183a-4192-a05f-d0acdf381501" />
+<img alt="spider_Hierarchy_text" src="https://github.com/user-attachments/assets/e94f1c0b-183a-4192-a05f-d0acdf381501" />
 
 #### 2. The Gait Controller (`LegController.cs`)
 
